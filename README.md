@@ -1,8 +1,10 @@
 # Ex.05: Restaurant Website
 
-**Date:** 01/12/2026  
-**Register Number:** 26005061  
-**Name:** Santosh Kumaran S  
+**Date:** 01/12/2026
+
+**Register Number:** 26005061
+
+**Name:** Santosh Kumaran S
 **Experiment:** 19AI414 – Ex.05: Complex Problem – Restaurant Website
 
 ## AIM
