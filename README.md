@@ -1,37 +1,62 @@
-# Ex.07 Restaurant Website
-## Date:
+# Ex.05 – Restaurant Website
 
-## AIM:
-To develop a static Restaurant website to display the food items and services provided by them.
+## Experiment Details
 
-## DESIGN STEPS:
+- **Experiment:** 19AI414 – Ex.05: Complex Problem – Restaurant Website
+- **Restaurant:** MADRAS LEAF – Authentic South Indian Cuisine
+- **Developed by:** Deeban B
 
-### Step 1:
-Requirement collection.
+## Aim
 
-### Step 2:
-Creating the layout using HTML and CSS.
+To design and develop a complete, responsive, static restaurant website using HTML5 and CSS3.
 
-### Step 3:
-Updating the sample content.
+## Restaurant Introduction
 
-### Step 4:
-Choose the appropriate style and color scheme.
+MADRAS LEAF celebrates authentic South Indian cuisine through traditional Tamil Nadu dishes, fresh ingredients and warm hospitality. The website presents the restaurant story, menu, administration team and contact details in a premium, consistent visual style.
 
-### Step 5:
-Validate the layout in various browsers.
+## Technologies Used
 
-### Step 6:
-Validate the HTML code.
+- HTML5
+- CSS3
 
-### Step 7:
-Publish the website in the given URL.
+No JavaScript, framework, backend or database is used.
 
-## PROGRAM:
+## Website Features
 
+- Responsive home, menu, administration and contact pages
+- Locally stored restaurant and staff photographs
+- 13 menu items organized into four categories
+- Six-member administration team
+- Clickable telephone and email links
+- HTML form validation and clear static-form limitation notice
+- Flexbox and CSS Grid layouts
 
-## OUTPUT:
+## Page Structure
 
+- `index.html` – Home page
+- `menu.html` – Menu page
+- `admin.html` – Administration page
+- `contact.html` – Contact page
+- `style.css` – Shared stylesheet
+- `images/` – Local image assets
 
-## RESULT:
-The program for designing software company website using HTML and CSS is completed successfully.
+## Selected Colour Scheme
+
+| Colour | Hex |
+|---|---|
+| Deep Forest Green | `#173D32` |
+| Dark Green | `#102B24` |
+| Antique Gold | `#C6A15B` |
+| Warm Ivory | `#F8F4E9` |
+| Soft Beige | `#E9E0CF` |
+| Dark Text | `#252820` |
+
+## Run Locally
+
+1. Download or clone the repository.
+2. Open `index.html` in a web browser.
+3. Alternatively, use VS Code Live Server and open `http://localhost:5500/`.
+
+## GitHub Repository
+
+https://github.com/deebanbhaskar/restweb
